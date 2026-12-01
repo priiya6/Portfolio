@@ -372,7 +372,7 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
   <div class="nav-logo">
     <div class="nav-logo-initials">PG</div>
     <div class="nav-logo-name">Priyaa Gaglani</div>
-    <div class="nav-logo-role">Backend · Full-Stack · Software · AI / ML · Cybersecurity</div>
+    <div class="nav-logo-role">Backend · Software · AI / ML · Cybersecurity</div>
   </div>
   <div class="nav-divider"></div>
   <div class="nav-links">
@@ -416,25 +416,29 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
   </h1>
 
   <p class="hero-subtitle fade-up d2">
-  <br><strong>Backend Developer </strong> · <strong>Software Developer </strong> · <strong>Full-Stack Developer </strong> · <strong>AI / ML </strong> <br> - crafting scalable, secure, production-grade systems.
+  <br><strong>Backend Developer </strong> · <strong>Software Developer </strong> · <strong>AI / ML </strong> <br> - crafting scalable, secure, production-grade systems.
   </p>
 
-  <div class="hero-pills fade-up d2">
-    <span class="hero-pill p1">TypeScript · Node.js · Express </span>
-    <span class="hero-pill p2">PostgreSQL · Prisma · Docker · Redis</span>
-    <span class="hero-pill p3">React 18 · REST APIs · Cybersecurity · RBAC </span>
-    <span class="hero-pill p4">JWT Auth · AWS · Cloud </span>
-    <span class="hero-pill p5">Python · Django · MySQL </span>
-    <span class="hero-pill p3">LangChain · FashionCLIP · FAISS · AI Agents</span>
-    <span class="hero-pill p2">MongoDB · Git · GitHub </span>
-    <span class="hero-pill p4">C++ · Java · AI / ML · Android </span>
-  </div>
+
+<div class="hero-pills fade-up d2">
+    <span class="hero-pill p1">TypeScript · Node.js · Express</span>
+    <span class="hero-pill p2">PostgreSQL · Prisma · Redis · Docker</span>
+    <span class="hero-pill p3">React 18 · Next.js · REST APIs</span>
+    <span class="hero-pill p1">Python · Java · Spring Boot</span>
+    <span class="hero-pill p2">RAG · LLM Integration · AI Agents</span>
+    <span class="hero-pill p3">LangChain · FashionCLIP · FAISS</span>
+    <span class="hero-pill p4">Groq · Gemini API · Conversational AI</span>
+    <span class="hero-pill p5">Django · MySQL · MongoDB · PostgreSQL</span>
+    <span class="hero-pill p4">JWT Auth · RBAC · Cybersecurity</span>
+    <span class="hero-pill p5">C++ · Git · GitHub · AWS</span>
+</div>
+
 
   <div class="hero-stats fade-up d3">
     <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="8.59" data-decimal="2">0</span></div><div class="hero-stat-label">CGPA</div></div>
     <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="5">0</span></div><div class="hero-stat-label">Internships</div></div>
-    <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="6">0</span></div><div class="hero-stat-label">Projects</div></div>
-    <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="19" data-suffix="+">0</span></div><div class="hero-stat-label">Certifications</div></div>
+    <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="9">0</span></div><div class="hero-stat-label">Projects</div></div>
+    <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="20" data-suffix="+">0</span></div><div class="hero-stat-label">Certifications</div></div>
     <div class="hero-stat"><div class="hero-stat-num"><span class="count-num" data-target="3">0</span></div><div class="hero-stat-label">Dance Wins</div></div>
   </div>
 
@@ -455,30 +459,54 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
   </div>
   <div class="proj-grid">
 
-    <!-- 01 Ledgr -->
-    <div class="proj-card featured card-glow fade-up">
-      <div class="proj-num">01</div>
-      <div class="proj-badges"><span class="proj-badge featured-badge">★ Enterprise</span><span class="proj-badge new">TypeScript</span></div>
-      <div class="proj-title">Ledgr — Financial Management System</div>
-      <div class="proj-sub">Production-Ready · TypeScript Monorepo · Cloud-Deployed</div>
-      <div class="proj-desc">Enterprise-grade financial record platform replacing spreadsheet workflows. Features backend-enforced RBAC (Viewer/Analyst/Admin), JWT auth, Redis caching, real-time Recharts analytics, audit logging, CSV/PDF exports, email alerts, Swagger API docs, and full Vitest/Supertest test coverage. Deployed on Render/Vercel via Docker Compose.</div>
-      <div class="proj-stack"><span class="proj-tech">TypeScript</span><span class="proj-tech">Node.js/Express</span><span class="proj-tech">Prisma ORM</span><span class="proj-tech">PostgreSQL</span><span class="proj-tech">React 18</span><span class="proj-tech">TailwindCSS</span><span class="proj-tech">Redis</span><span class="proj-tech">Docker</span><span class="proj-tech">Zod</span><span class="proj-tech">Swagger</span></div>
-      <a href="https://github.com/priiya6/Ledgr" target="_blank" class="proj-link">View on GitHub ↗</a>
-    </div>
+    <!-- 01 OpsSentinel -->
+<div class="proj-card featured card-glow fade-up">
+  <div class="proj-num">01</div>
+  <div class="proj-badges">
+    <span class="proj-badge featured-badge">★ Major Project</span>
+    <span class="proj-badge new">AIOps</span>
+    <span class="proj-badge new">AI Integration</span>
+  </div>
+  <div class="proj-title">OpsSentinel — AI-Powered AIOps Incident Diagnosis System</div>
+  <div class="proj-sub">Intelligent Monitoring · Root Cause Analysis · Automated Remediation</div>
+  <div class="proj-desc">Developed an AIOps platform that simulates microservice failures, correlates telemetry events, identifies incidents, and diagnoses root causes using knowledge-base retrieval and LLM integration. Implements confidence-based remediation safeguards, human escalation for uncertain cases, and audit tracking, with deterministic fallback for offline operation.</div>
+  <div class="proj-stack">
+    <span class="proj-tech">Java</span>
+    <span class="proj-tech">Spring Boot</span>
+    <span class="proj-tech">React</span>
+    <span class="proj-tech">PostgreSQL</span>
+    <span class="proj-tech">RAG</span>
+    <span class="proj-tech">LLM Integration</span>
+    <span class="proj-tech">REST APIs</span>
+  </div>
+  <a href="https://github.com/priiya6/Ops" target="_blank" class="proj-link">View on GitHub ↗</a>
+</div>
 
-      <!-- 02 Convo ChatApp -->
-      <div class="proj-card featured card-glow fade-up">
-        <div class="proj-num">02</div>
-        <div class="proj-badges"><span class="proj-badge new">Full-Stack</span><span class="proj-badge featured-badge">Android APK</span><span class="proj-badge new">Realtime</span></div>
-        <div class="proj-title">Convo — Real-Time Chat App</div>
-        <div class="proj-sub">React · Supabase · Capacitor</div>
-        <div class="proj-desc">Production-grade real-time messaging app with Supabase Auth (JWT), PostgreSQL database, Supabase Realtime via Postgres CDC for live messages, Supabase Broadcast for typing indicators, optimistic UI for instant message display, Row Level Security at the database level, skeleton loaders, and packaged as an Android APK with Capacitor.</div>
-        <div class="proj-stack"><span class="proj-tech">React 18</span><span class="proj-tech">Vite</span><span class="proj-tech">Supabase Auth</span><span class="proj-tech">PostgreSQL</span><span class="proj-tech">Supabase Realtime</span><span class="proj-tech">Capacitor</span><span class="proj-tech">RLS</span><span class="proj-tech">React Router</span></div>
-        <a href="https://github.com/priiya6/ChatApp" target="_blank" class="proj-link">View on GitHub ↗</a>
-    </div>
 
+<!-- 02 Aria -->
+<div class="proj-card featured card-glow fade-up">
+  <div class="proj-num">02</div>
+  <div class="proj-badges">
+    <span class="proj-badge featured-badge">AI Agent</span>
+    <span class="proj-badge new">Voice AI</span>
+    <span class="proj-badge new">Full-Stack</span>
+  </div>
+  <div class="proj-title">Aria — AI-Powered Customer Experience Agent</div>
+  <div class="proj-sub">Conversational AI · Voice Interaction · Customer Support</div>
+  <div class="proj-desc">Built an AI-powered customer support agent with conversational interaction and voice-based assistance. Integrated backend chat and conversation-summary APIs with LLM provider configuration, enabling users to interact with the assistant and receive contextual responses. Includes mock order data for demonstrating customer-support workflows.</div>
+  <div class="proj-stack">
+    <span class="proj-tech">Next.js</span>
+    <span class="proj-tech">TypeScript</span>
+    <span class="proj-tech">AI Agents</span>
+    <span class="proj-tech">LLM APIs</span>
+    <span class="proj-tech">Groq</span>
+    <span class="proj-tech">Gemini</span>
+    <span class="proj-tech">REST APIs</span>
+  </div>
+  <a href="https://github.com/priiya6/CXAgent" target="_blank" class="proj-link">View on GitHub ↗</a>
+</div>
 
-     <!-- 03 TailorTalk -->
+    <!-- 03 TailorTalk -->
     <div class="proj-card featured card-glow fade-up d1">
       <div class="proj-num">03</div>
       <div class="proj-badges"><span class="proj-badge featured-badge">AI Agent</span><span class="proj-badge new">LangChain</span></div>
@@ -491,10 +519,33 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
         <a href="https://tailortalk-priya.streamlit.app/" target="_blank" class="proj-link">Live Demo ↗</a>
       </div>
     </div>
-    
-    <!-- 04 TravelVista -->
-    <div class="proj-card card-glow fade-up d2">
+
+    <!-- 04 Ledgr -->
+    <div class="proj-card featured card-glow fade-up">
       <div class="proj-num">04</div>
+      <div class="proj-badges"><span class="proj-badge featured-badge">★ Enterprise</span><span class="proj-badge new">TypeScript</span></div>
+      <div class="proj-title">Ledgr — Financial Management System</div>
+      <div class="proj-sub">Production-Ready · TypeScript Monorepo · Cloud-Deployed</div>
+      <div class="proj-desc">Enterprise-grade financial record platform replacing spreadsheet workflows. Features backend-enforced RBAC (Viewer/Analyst/Admin), JWT auth, Redis caching, real-time Recharts analytics, audit logging, CSV/PDF exports, email alerts, Swagger API docs, and full Vitest/Supertest test coverage. Deployed on Render/Vercel via Docker Compose.</div>
+      <div class="proj-stack"><span class="proj-tech">TypeScript</span><span class="proj-tech">Node.js/Express</span><span class="proj-tech">Prisma ORM</span><span class="proj-tech">PostgreSQL</span><span class="proj-tech">React 18</span><span class="proj-tech">TailwindCSS</span><span class="proj-tech">Redis</span><span class="proj-tech">Docker</span><span class="proj-tech">Zod</span><span class="proj-tech">Swagger</span></div>
+      <a href="https://github.com/priiya6/Ledgr" target="_blank" class="proj-link">View on GitHub ↗</a>
+    </div>
+
+      <!-- 05 Convo ChatApp -->
+      <div class="proj-card featured card-glow fade-up">
+        <div class="proj-num">05</div>
+        <div class="proj-badges"><span class="proj-badge new">Full-Stack</span><span class="proj-badge featured-badge">Android APK</span><span class="proj-badge new">Realtime</span></div>
+        <div class="proj-title">Convo — Real-Time Chat App</div>
+        <div class="proj-sub">React · Supabase · Capacitor</div>
+        <div class="proj-desc">Production-grade real-time messaging app with Supabase Auth (JWT), PostgreSQL database, Supabase Realtime via Postgres CDC for live messages, Supabase Broadcast for typing indicators, optimistic UI for instant message display, Row Level Security at the database level, skeleton loaders, and packaged as an Android APK with Capacitor.</div>
+        <div class="proj-stack"><span class="proj-tech">React 18</span><span class="proj-tech">Vite</span><span class="proj-tech">Supabase Auth</span><span class="proj-tech">PostgreSQL</span><span class="proj-tech">Supabase Realtime</span><span class="proj-tech">Capacitor</span><span class="proj-tech">RLS</span><span class="proj-tech">React Router</span></div>
+        <a href="https://github.com/priiya6/ChatApp" target="_blank" class="proj-link">View on GitHub ↗</a>
+    </div>
+
+ 
+    <!-- 06 TravelVista -->
+    <div class="proj-card card-glow fade-up d2">
+      <div class="proj-num">06</div>
       <div class="proj-badges"><span class="proj-badge featured-badge">Full-Stack</span><span class="proj-badge new">Live</span></div>
       <div class="proj-title">TravelVista — Travel Booking Platform</div>
       <div class="proj-sub">End-to-End Web App · Admin Panel · Payment Simulation</div>
@@ -503,9 +554,23 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
       <a href="https://github.com/PriyaaGaglani/TravelVistaa" target="_blank" class="proj-link">View on GitHub ↗</a>
     </div>
 
-    <!-- 05 ParkEase -->
+       <!-- 07 Food Donation -->
+    <div class="proj-card fade-up d3">
+      <div class="proj-num">07</div>
+      <div class="proj-badges"><span class="proj-badge new">Social Impact</span></div>
+      <div class="proj-title">Food Donation &amp; Distribution Tracker</div>
+      <div class="proj-sub">NGO Platform · Apr – May 2025</div>
+      <div class="proj-desc">Web-based platform streamlining NGO food donation and delivery operations. MySQL-backed data management, CSV export reporting, and pandas/matplotlib analytics dashboards for visualizing donation trends over time.</div>
+      <div class="proj-stack"><span class="proj-tech">Python</span><span class="proj-tech">Django</span><span class="proj-tech">Streamlit</span><span class="proj-tech">MySQL</span><span class="proj-tech">Pandas</span><span class="proj-tech">Matplotlib</span></div>
+      <div class="proj-links">
+        <a href="https://github.com/PriyaaGaglani/food-donation-tracker" target="_blank" class="proj-link">View on GitHub ↗</a>
+      <a href="https://tailortalk-priya.streamlit.app/" target="_blank" class="proj-link">Live Demo ↗</a>
+      </div>
+    </div>
+
+    <!-- 08 ParkEase -->
     <div class="proj-card card-glow fade-up d3">
-      <div class="proj-num">05</div>
+      <div class="proj-num">08</div>
       <div class="proj-badges"><span class="proj-badge smart-city">Smart City</span><span class="proj-badge featured-badge">Middleware</span></div>
       <div class="proj-title">ParkEase — Smart Parking System</div>
       <div class="proj-sub">Distributed Architecture · JMS · IoT-Inspired</div>
@@ -513,20 +578,10 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
       <div class="proj-stack"><span class="proj-tech">Java Servlets</span><span class="proj-tech">JSP</span><span class="proj-tech">JMS</span><span class="proj-tech">MySQL</span><span class="proj-tech">GlassFish</span><span class="proj-tech">HTML/CSS/JS</span></div>
     </div>
 
-    <!-- 06 Food Donation -->
-    <div class="proj-card fade-up d3">
-      <div class="proj-num">06</div>
-      <div class="proj-badges"><span class="proj-badge new">Social Impact</span></div>
-      <div class="proj-title">Food Donation &amp; Distribution Tracker</div>
-      <div class="proj-sub">NGO Platform · Apr – May 2025</div>
-      <div class="proj-desc">Web-based platform streamlining NGO food donation and delivery operations. MySQL-backed data management, CSV export reporting, and pandas/matplotlib analytics dashboards for visualizing donation trends over time.</div>
-      <div class="proj-stack"><span class="proj-tech">Python</span><span class="proj-tech">Django</span><span class="proj-tech">Streamlit</span><span class="proj-tech">MySQL</span><span class="proj-tech">Pandas</span><span class="proj-tech">Matplotlib</span></div>
-      <a href="https://github.com/PriyaaGaglani/food-donation-tracker" target="_blank" class="proj-link">View on GitHub ↗</a>
-    </div>
 
-    <!-- 07 Graphical Auth -->
+    <!-- 09 Graphical Auth -->
     <div class="proj-card fade-up d3">
-      <div class="proj-num">07</div>
+      <div class="proj-num">09</div>
       <div class="proj-badges"><span class="proj-badge security">Security</span><span class="proj-badge featured-badge">Research PoC</span></div>
       <div class="proj-title">Graphical Authentication System</div>
         <div class="proj-sub">Steganography · Novel Security · Apr 2025</div>
@@ -536,6 +591,7 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
       </div>
   </div>
 </section>
+
 
 <!-- ── INTERNSHIPS ── -->
 <section id="internships">
@@ -617,17 +673,17 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
     </div>
     <div class="skill-card fade-up d2">
       <div class="skill-card-head"><span class="skill-card-icon">🛠️</span><span class="skill-card-title">Tools &amp; Infra</span></div>
-      <div class="stags"><span class="stag tool">Git / GitHub</span><span class="stag tool">Docker</span><span class="stag tool">Redis</span><span class="stag tool">AWS</span><span class="stag tool">Render/Vercel</span><span class="stag tool">Swagger</span><span class="stag tool">Vitest/Supertest</span><span class="stag tool">GlassFish</span><span class="stag tool">AutoCAD</span><span class="stag tool">Power BI</span><span class="stag tool">Tableau</span></div>
+      <div class="stags"><span class="stag tool">Git / GitHub</span><span class="stag tool">Docker</span><span class="stag tool">Redis</span><span class="stag tool">AWS</span><span class="stag tool">Render/Vercel</span><span class="stag tool">Groq</span><span class="stag tool">Gemini API</span><span class="stag tool">Swagger</span><span class="stag tool">Vitest/Supertest</span><span class="stag tool">GlassFish</span><span class="stag tool">AutoCAD</span><span class="stag tool">Power BI</span><span class="stag tool">Tableau</span></div>
     </div>
   </div>
   <div class="skills-row">
     <div class="skill-card fade-up">
       <div class="skill-card-head"><span class="skill-card-icon">🎨</span><span class="skill-card-title">Frameworks</span></div>
-      <div class="stags"><span class="stag fw">ReactJS</span><span class="stag fw">TailwindCSS</span><span class="stag fw">Streamlit</span><span class="stag fw">UI/UX</span><span class="stag fw">React Router</span><span class="stag fw">Capacitor</span><span class="stag fw">Zod</span></div>
+      <div class="stags"><span class="stag fw">ReactJS</span><span class="stag fw">TailwindCSS</span><span class="stag fw">Streamlit</span><span class="stag fw">Spring Boot</span><span class="stag fw">Next.js</span><span class="stag fw">UI/UX</span><span class="stag fw">React Router</span><span class="stag fw">Capacitor</span><span class="stag fw">Zod</span></div>
     </div>
        <div class="skill-card fade-up d2">
       <div class="skill-card-head"><span class="skill-card-icon">🤖</span><span class="skill-card-title">AI / ML</span></div>
-      <div class="stags"><span class="stag lang">LangChain</span><span class="stag lang">FashionCLIP</span><span class="stag lang">Hugging Face Transformers</span><span class="stag lang">FAISS</span><span class="stag lang">AI Agents</span><span class="stag lang">Embeddings</span><span class="stag lang">Vector Search</span></div>
+      <div class="stags"><span class="stag lang">LangChain</span><span class="stag lang">FashionCLIP</span><span class="stag lang">Hugging Face Transformers</span><span class="stag lang">FAISS</span><span class="stag lang">RAG</span><span class="stag lang">LLM Integration</span><span class="stag lang">Conversational AI</span><span class="stag lang">Voice AI</span><span class="stag lang">AI Agents</span><span class="stag lang">Embeddings</span><span class="stag lang">Vector Search</span></div>
     </div>
     </div>
       <div class="skills-row">
@@ -643,10 +699,36 @@ section{min-height:100vh;padding:96px 80px;display:flex;flex-direction:column;ju
 </section>
 
 <!-- ── CERTIFICATIONS ── -->
+
 <section id="certifications">
   <div class="sec-header fade-up">
     <div class="sec-tag">Certification Courses</div>
     <div class="sec-title">Credentials <em>&amp;</em> Badges</div>
+  </div>
+
+  <div class="cert-feature fade-up d1" style="margin-bottom:24px;background:linear-gradient(135deg,#0c160c,#121e12);border-color:rgba(80,224,144,.18);">
+    <div>
+      <div class="cf-title">NPTEL Certification - Fondations of Virtual Reality</div>
+      </div>
+      <div class="cf-right">
+      <div class="cf-orb">🎓</div>
+      <div class="cf-badges">
+        <div class="cf-badge">NPTEL</div>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="cert-feature fade-up">
+    <div>
+    <div class="cf-title">NPTEL Certification - Management Information System</div>
+      </div>
+    <div class="cf-right">
+      <div class="cf-orb">🎓</div>
+      <div class="cf-badges">
+        <div class="cf-badge">NPTEL</div>
+      </div>
+    </div>
   </div>
 
   <div class="cert-feature fade-up d1" style="margin-bottom:24px;background:linear-gradient(135deg,#0c160c,#121e12);border-color:rgba(80,224,144,.18);">
